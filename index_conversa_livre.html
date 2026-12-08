@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Conversa por Voz</title>
+  <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.53.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
@@ -19,10 +20,10 @@
   </p>
   <hr>
   <h4>INSIRA AS SUAS CHAVES DE API</h4>
-  Google Gemini (Texto): <br><br>
+  <strong>Google Gemini (Texto):</strong> <br>
   Chave: <input type = "password" class="chave" id="chaveAPI" placeholder = "Chave API do Gemini" oninput="verificarCampos()"> <br><br>
-  Azure Speech (Áudio): <br><br>
-  Chave: <input type = "password" class="chave" id="chaveSpeech" placeholder = "Chave do Azure Speech">
+  <strong>Azure Speech (Áudio):</strong> <br>
+  Chave: <input type = "password" class="chave" id="chaveSpeech" placeholder = "Chave do Azure Speech"><br>
   Região: <input type = "text" id="regiaoSpeech">
   <button id="btnMostrarChave" onclick = "mostrarChave()" hidden>Mostrar Chaves</button>
   <hr> <br>

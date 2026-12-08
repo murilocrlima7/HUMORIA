@@ -1,0 +1,290 @@
+/* =========================================================
+   HUMORIA — Estilo visual
+   Paleta inspirada no PDF: verde-escuro, roxo, coral e creme.
+   ========================================================= */
+
+:root {
+  --cor-fundo: #f6f2e8;
+  --cor-superficie: #fffdf7;
+  --cor-texto: #292824;
+  --cor-texto-suave: #68645c;
+  --cor-verde: #07594d;
+  --cor-verde-hover: #06483f;
+  --cor-roxo: #44388d;
+  --cor-coral: #e99a7c;
+  --cor-amarelo: #eadfbd;
+  --cor-borda: #e5ddca;
+  --sombra: 0 8px 24px rgba(49, 43, 32, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--cor-fundo);
+}
+
+body {
+  width: min(900px, calc(100% - 32px));
+  margin: 36px auto;
+  padding: 36px clamp(20px, 5vw, 52px);
+  color: var(--cor-texto);
+  background-color: var(--cor-superficie);
+  background-image:
+    linear-gradient(rgba(234, 223, 189, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(234, 223, 189, 0.22) 1px, transparent 1px);
+  background-size: 42px 42px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 18px;
+  box-shadow: var(--sombra);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1 {
+  margin: 0 0 18px;
+  color: var(--cor-verde);
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: 0.045em;
+  text-align: center;
+}
+
+h3,
+h4 {
+  color: var(--cor-verde);
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 28px 0 14px;
+  font-size: 1.35rem;
+}
+
+h4 {
+  margin: 22px 0 12px;
+  font-size: 1.05rem;
+}
+
+p {
+  margin: 14px 0;
+}
+
+#aviso {
+  margin: 24px 0;
+  padding: 16px 18px;
+  color: #51452f;
+  background: #fbf0d5;
+  border-left: 5px solid var(--cor-coral);
+  border-radius: 8px;
+  font-size: 0.94rem;
+}
+
+#aviso strong:first-child {
+  color: #8d4e37;
+}
+
+hr {
+  height: 1px;
+  margin: 26px 0;
+  border: 0;
+  background: var(--cor-borda);
+}
+
+/* Navegação e ações */
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin: 4px 6px 4px 0;
+  padding: 10px 17px;
+  color: #fff;
+  background: var(--cor-verde);
+  border: 1px solid var(--cor-verde);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease,
+              transform 150ms ease, box-shadow 150ms ease;
+}
+
+button:hover {
+  background: var(--cor-verde-hover);
+  border-color: var(--cor-verde-hover);
+  box-shadow: 0 4px 12px rgba(7, 89, 77, 0.16);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(68, 56, 141, 0.25);
+  outline-offset: 2px;
+}
+
+#btnGravar {
+  background: var(--cor-roxo);
+  border-color: var(--cor-roxo);
+}
+
+#btnGravar:hover {
+  background: #352b73;
+  border-color: #352b73;
+}
+
+#btnMostrarChave {
+  color: var(--cor-roxo);
+  background: transparent;
+  border-color: var(--cor-roxo);
+}
+
+#btnMostrarChave:hover {
+  color: #fff;
+  background: var(--cor-roxo);
+}
+
+/* Campos e áreas de texto */
+input,
+textarea {
+  max-width: 100%;
+  padding: 11px 13px;
+  color: var(--cor-texto);
+  background: #fffefa;
+  border: 1px solid #d8d0bf;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.95rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input {
+  min-height: 42px;
+  margin: 4px 5px 4px 0;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--cor-roxo);
+  box-shadow: 0 0 0 3px rgba(68, 56, 141, 0.09);
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #999286;
+}
+
+input[type="password"],
+input[type="text"] {
+  width: min(100%, 340px);
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 125px;
+  resize: vertical;
+}
+
+/* Conteúdo produzido pela aplicação */
+#imagemDia {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  margin: 18px auto;
+  border: 4px solid #fff;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
+#descricaoFoto,
+#statusVoz,
+#resposta,
+#historico {
+  overflow-wrap: anywhere;
+}
+
+#descricaoFoto {
+  margin: 14px 0;
+  padding: 14px 16px;
+  background: rgba(234, 223, 189, 0.28);
+  border-radius: 9px;
+}
+
+#statusVoz {
+  margin: 10px 0;
+  color: var(--cor-roxo);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+#resposta {
+  margin: 18px 0;
+  padding: 18px;
+  background: #f0f5ef;
+  border: 1px solid #d5e4d8;
+  border-left: 5px solid var(--cor-verde);
+  border-radius: 10px;
+  white-space: pre-wrap;
+}
+
+#historico {
+  min-height: 40px;
+  padding: 16px;
+  background: rgba(234, 223, 189, 0.22);
+  border: 1px solid var(--cor-borda);
+  border-radius: 10px;
+}
+
+#historico:empty,
+#resposta:empty,
+#descricaoFoto:empty {
+  display: none;
+}
+
+/* Elementos adicionados dinamicamente pelo JavaScript */
+#historico > *,
+#resposta > * {
+  max-width: 100%;
+}
+
+#historico > * + * {
+  margin-top: 12px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 600px) {
+  body {
+    width: calc(100% - 20px);
+    margin: 10px auto;
+    padding: 24px 16px;
+    border-radius: 12px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  button {
+    margin-bottom: 8px;
+  }
+
+  input[type="password"],
+  input[type="text"] {
+    width: 100%;
+  }
+}
