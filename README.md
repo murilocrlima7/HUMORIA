@@ -34,4 +34,4 @@ Em paralelo, durante o desenvolvimento, a IA foi utilizada como ferramenta de co
 
 Ademais, a IA contribuiu com sugestões de funcionalidades e melhorias que poderiam complementar a proposta inicial da aplicação, auxiliando na evolução da aplicação ao longo da sua construção.
 
-Entretando, por fim, a estilização visual da aplicação, implementada por meio de CSS, foi inteiramente desenvolvida com o auxílio da IA.
+Entretanto, para finalizar, a estilização visual da aplicação foi inteiramente desenvolvida com o auxílio da IA.
