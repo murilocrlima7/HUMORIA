@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Foto do Dia</title>
+  <script src="https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.53.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1><strong>HUMORIA APP</strong></h1>
+  <button onclick = "window.location.href = 'index_conversa_livre.html'">Conversação</button>
+  <button onclick = "window.location.href = 'index_analise_imagem.html'">Análise de fotografias</button>
+  <br><br>
+  <p id="aviso">
+    <strong>AVISO</strong>: as respostas desta aplicação são geradas por inteligência artificial e podem conter imprecisões. <br>
+    O HumorIA é um apoio ao autoconhecimento e não substitui acompanhamento psicológico ou psiquiátrico.
+    Não informe dados pessoais (CPF, telefone, e-mail, cartão, etc.). <br>
+    Em risco imediato, ligue para o <strong>SAMU (192)</strong> ou para o <strong>Centro de Valorização da Vida (188)</strong>.
+  </p>
+  <hr>
+  <h4>INSIRA AS SUAS CHAVES DE API</h4>
+  Google Gemini (Texto): <br><br>
+  Chave: <input type = "password" class="chave" id="chaveAPI" placeholder = "Chave API do Gemini" oninput="verificarCampos()"> <br><br>
+  Azure Speech (Áudio): <br><br>
+  Chave: <input type = "password" class="chave" id="chaveSpeech" placeholder = "Chave do Azure Speech">
+  Região: <input type = "text" id="regiaoSpeech"> <br><br>
+  Azure Vision (Imagem): <br><br>
+  Chave: <input type = "password" class="chave" id="chaveVision" placeholder = "Chave do Azure Vision">
+  Endpoint: <input type = "text" id="endpointVision" placeholder = "https://seu-recurso.cognitiveservices.azure.com">
+  <button id="btnMostrarChave" onclick = "mostrarChave()" hidden>Mostrar Chaves</button>
+  <hr> <br>
+  <strong>Sorteie uma imagem</strong> <br><br>
+  <button id="btnSortear" onclick="sortearImagem()">🖼️ Sortear imagem</button>
+  <br><br>
+  <img id="imagemDia" alt="Imagem sorteada pelo app" width="400" hidden>
+  <div id="descricaoFoto"></div>
+  <br>
+  Escreva manualmente ou grave a sua fala sobre o você está sentindo <br>
+  <button id="btnGravar" onclick="gravar()">🎤 Gravar</button> <br><br>
+  <div id="statusVoz"></div> <br><br>
+  <textarea id="txtPergunta" rows="5" cols="80" maxlength="1000" oninput="verificarCampos()" placeholder = "Responda à pergunta de reflexão (sem dados pessoais)"></textarea>
+  <br><br>
+  <button id="btnPerguntar" onclick="enviar()" hidden>Analisar relato</button> <br> <br>
+  <div id="resposta"></div>
+  <br>
+  <hr>
+  <h3>Histórico da sessão: </h3>
+  <div id="historico"></div>
+</body>
+</html>
