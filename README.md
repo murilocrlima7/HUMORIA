@@ -1,5 +1,5 @@
 # HUMORIA
-Aplicativo focado no apoio ao autoconhecimento.
+Aplicativo de bem-estar focado no apoio ao autoconhecimento.
 
 ## Serviços de Inteligência Artificial e Configuração
 
