@@ -1,5 +1,12 @@
-# HUMORIA
-Aplicativo de bem-estar focado no apoio ao autoconhecimento.
+# HUMORIA: app de bem-estar focado no apoio ao autoconhecimento
+
+Estudante: Murilo César Rodrigues Lima
+
+Graduação: Engenharia de Computação - PUC Minas
+
+Disciplina: Trabalho Interdisciplinar II: Sistemas Inteligentes
+
+Professor: Sandro Jerônimo
 
 ## Serviços de Inteligência Artificial utilizados
 O HumorIA utiliza três serviços externos de inteligência artificial, responsáveis por diferentes funcionalidades da aplicação:
