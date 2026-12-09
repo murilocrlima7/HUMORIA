@@ -1,8 +1,7 @@
 # HUMORIA
 Aplicativo de bem-estar focado no apoio ao autoconhecimento.
 
-## Serviços de Inteligência Artificial e Configuração
-
+## Serviços de Inteligência Artificial utilizados
 O HumorIA utiliza três serviços externos de inteligência artificial, responsáveis por diferentes funcionalidades da aplicação:
 
 **1. Google Gemini - Geração de texto (LLM)**
